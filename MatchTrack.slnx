@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="MatchTrack.Api/MatchTrack.Api.csproj" />
+  <Project Path="MatchTrack.Application/MatchTrack.Application.csproj" />
+  <Project Path="MatchTrack.Domain/MatchTrack.Domain.csproj" />
+  <Project Path="MatchTrack.Infrastructure/MatchTrack.Infrastructure.csproj" />
+</Solution>
